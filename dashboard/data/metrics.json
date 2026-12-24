@@ -1,4 +1,10 @@
 {
+  "agent_right_financebench": {
+    "value": 92,
+    "display": "92 of 110",
+    "source_file": "evals/results/agentic_financebench_full.json",
+    "source_detail": "End-to-end agent test, 2026-10-30: gpt-4o-mini calling the live tools. 92 right, 14 wrong, 4 refused on the FinanceBench questions with a numeric answer. Search only scored 67."
+  },
   "numerical_accuracy_financebench": {
     "value": 0.9104858246328835,
     "display": "91.0%",
