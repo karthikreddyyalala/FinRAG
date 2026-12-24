@@ -48,7 +48,7 @@ export const INCIDENTS = [
     symptom: "The site credited the 91.0% FinanceBench score to Claude Sonnet.",
     root_cause:
       "The account's Bedrock quota was 0. Over 100 days CloudWatch shows 241 successful Bedrock calls against about 20,000 throttles, so the gpt-4o-mini fallback wrote most answers. The answer files never recorded which model wrote them.",
-    fix: "Evals now play the client with a named model and record it on every answer. The 91.0% figure stays on this site with that caveat until it is re-measured.",
+    fix: "Evals now play the client with a named model and record it on every answer. The 91.0% figure is no longer the headline; the site leads with the end-to-end agent score.",
   },
   {
     title: "Vector hits arrived cut to 1,000 characters",
